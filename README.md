@@ -10,7 +10,7 @@ changes the icon of the "More apps" button, which shows three dots.
 - **Three dots:** Tessel's own icon.
 
 An SVG that names one colour at most is drawn in the bar's text colour. Other pictures keep their colours. A copy of your
-file is used, so you may move or delete the original.
+file is used, at most 128×128 and in its own proportions, so you may move or delete the original.
 
 Needs tessel-mods 0.5.0 or newer, and python3-pillow for pictures other than SVG. Tested with tessel-dock 0.1.0-53.
 
