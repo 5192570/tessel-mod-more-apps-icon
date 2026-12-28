@@ -1,7 +1,7 @@
 {
   "id": "more-apps-icon",
   "name": "More apps icon",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shows a triangle or a picture of your choice on the More apps button instead of the three dots. The triangle points where the pop-up opens.",
   "author": "5192570",
   "repository": "https://github.com/5192570/tessel-mod-more-apps-icon",
@@ -9,7 +9,8 @@
   "kind": "style",
   "component": "tessel-dock",
   "tessel": [
-    "0.1.0-53"
+    "0.1.0-53",
+    "0.1.0-54"
   ],
   "tessel_mods": "0.5.0",
   "settings": {
